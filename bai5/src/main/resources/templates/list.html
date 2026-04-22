@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Doctor List</title>
+</head>
+<body>
+
+<h2>Doctor List</h2>
+
+<table border="1">
+    <tr>
+        <th>ID</th>
+        <th>Name</th>
+        <th>Specialty</th>
+        <th>Phone</th>
+        <th>Avatar</th>
+    </tr>
+
+    <tr th:each="d : ${list}">
+        <td th:text="${d.id}"></td>
+        <td th:text="${d.name}"></td>
+        <td th:text="${d.specialty}"></td>
+        <td th:text="${d.phone}"></td>
+        <td>
+            <img th:src="@{'/images/' + ${d.avatar}}" width="80">
+        </td>
+    </tr>
+
+</table>
+
+<a href="/med-manager/add">Add Doctor</a>
+
+</body>
+</html>

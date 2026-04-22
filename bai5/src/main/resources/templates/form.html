@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Add Doctor</title>
+</head>
+<body>
+
+<h2>Add Doctor</h2>
+
+<form action="/med-manager/save" method="post">
+
+    ID: <input type="text" name="id"><br>
+    Name: <input type="text" name="name"><br>
+    Specialty: <input type="text" name="specialty"><br>
+    Experience: <input type="number" name="experience"><br>
+    Phone: <input type="text" name="phone"><br>
+    Address: <input type="text" name="address"><br>
+    Start Date: <input type="text" name="startDate"><br>
+    Avatar: <input type="text" name="avatar"><br>
+
+    <button type="submit">Save</button>
+
+</form>
+
+</body>
+</html>

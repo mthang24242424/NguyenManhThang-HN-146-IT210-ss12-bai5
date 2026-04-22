@@ -1,0 +1,35 @@
+PHẦN 1 - SCENARIO ANALYSIS
+
+1. Sai vị trí đặt ảnh (Static Resource Error)
+
+- Nếu ảnh avatar không đặt trong:
+  src/main/resources/static/images
+
+→ Khi load HTML:
+- Ảnh sẽ bị lỗi (404 Not Found)
+- Không hiển thị trên giao diện
+
+Nguyên nhân:
+- Spring Boot chỉ tự động serve file trong thư mục static
+
+---
+
+2. Sai cấu hình Port
+
+- Nếu không đổi port hoặc port bị trùng (ví dụ 8080 đang dùng)
+
+→ Khi chạy app:
+- Lỗi: Port already in use
+- Ứng dụng không khởi động được
+
+---
+
+3. Thiếu dependency (Thymeleaf hoặc Web)
+
+- Nếu thiếu:
+  spring-boot-starter-web → không chạy web
+  spring-boot-starter-thymeleaf → HTML không render
+
+→ Lỗi:
+- Whitelabel Error Page
+- 404 khi truy cập
